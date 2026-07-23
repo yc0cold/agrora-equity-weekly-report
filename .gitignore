@@ -13,8 +13,6 @@ node_modules/
 output/.yfinance-cache/
 
 # Generated workbooks, PowerPoint, and inspection artifacts
-output/*.xlsx
-output/*.pptx
 output/*.inspect.ndjson
 output/*.ndjson
 output/equity_weekly_updated/
