@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# Local caches
+.cache/
+.agents/
+output/.yfinance-cache/
+
+# Generated workbooks, PowerPoint, and inspection artifacts
+output/*.xlsx
+output/*.pptx
+output/*.inspect.ndjson
+output/*.ndjson
+output/equity_weekly_updated/
+template/*.inspect.ndjson
+
+# Generated chart exports
+output/charts/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
